@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #7293e2;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+body > div {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 20px;
+  width: 380px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+#display {
+  background: #0f172a;
+  color: white;
+  min-height: 80px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  padding: 20px;
+  text-align: right;
+  font-size: 2.2rem;
+  overflow-x: auto;
+  word-wrap: break-word;
+}
+
+#buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+button {
+  border: none;
+  border-radius: 12px;
+  height: 65px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  cursor: pointer;
+  background: #334155;
+  color: white;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #475569;
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+button:nth-child(11),
+button:nth-child(12),
+button:nth-child(13),
+button:nth-child(14),
+button:nth-child(15) {
+  background: #f97316;
+}
+
+button:nth-child(11):hover,
+button:nth-child(12):hover,
+button:nth-child(13):hover,
+button:nth-child(14):hover,
+button:nth-child(15):hover {
+  background: #ea580c;
+}
+
+button:nth-child(16),
+button:nth-child(17),
+button:nth-child(19) {
+  background: #dc2626;
+}
+
+button:nth-child(16):hover,
+button:nth-child(17):hover,
+button:nth-child(19):hover {
+  background: #b91c1c;
+}
+
+#head {
+  text-align: center;
+  color: #94a3b8;
+  margin-top: 15px;
+  font-size: 1rem;
+}
